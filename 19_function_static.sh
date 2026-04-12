@@ -10,13 +10,14 @@ welcomeNote() {
 	echo "Age is $2"
 	echo "Location is $3"
 	echo "Department $4"
+	echo "Company $5"
 	echo "_____________"
 
 }
 
 # To call the Static Faction
-welcomeNote Nasir 50 JT ICT
-welcomeNote Yasir 35 WT Security
-welcomeNote Ibraheem 18 OPF Development
+welcomeNote Nasir 50 JT ICT People 
+welcomeNote Yasir 35 WT Security HBL
+welcomeNote Ibraheem 18 OPF Development HTC
 
 
